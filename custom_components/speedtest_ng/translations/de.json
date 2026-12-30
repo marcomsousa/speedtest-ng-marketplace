@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Möchten Sie die Einrichtung starten?"
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "run_speedtest": {
+        "name": "Geschwindigkeitstest starten"
+      }
+    },
+    "sensor": {
+      "download": {
+        "name": "Download",
+        "state_attributes": {
+          "bytes_received": {
+            "name": "Empfangene Bytes"
+          },
+          "protocol": {
+            "name": "Protokoll"
+          },
+          "server_country": {
+            "name": "Serverland"
+          },
+          "server_id": {
+            "name": "Server-ID"
+          },
+          "server_name": {
+            "name": "Servername"
+          },
+          "server_sponsor": {
+            "name": "Serversponsor"
+          }
+        }
+      },
+      "jitter": {
+        "name": "Jitter"
+      },
+      "loaded_ping_download": {
+        "name": "Ping unter Last (Download)"
+      },
+      "loaded_ping_upload": {
+        "name": "Ping unter Last (Upload)"
+      },
+      "packet_loss": {
+        "name": "Paketverlust"
+      },
+      "ping": {
+        "name": "Ping",
+        "state_attributes": {
+          "protocol": {
+            "name": "Protokoll"
+          },
+          "server_country": {
+            "name": "Serverland"
+          },
+          "server_distance": {
+            "name": "Serverentfernung"
+          },
+          "server_id": {
+            "name": "Server-ID"
+          },
+          "server_name": {
+            "name": "Servername"
+          },
+          "server_sponsor": {
+            "name": "Serversponsor"
+          }
+        }
+      },
+      "protocol": {
+        "name": "Protokoll",
+        "state": {
+          "http": "HTTP",
+          "tcp": "TCP"
+        }
+      },
+      "server": {
+        "name": "Server",
+        "state_attributes": {
+          "server_country": {
+            "name": "Serverland"
+          },
+          "server_distance": {
+            "name": "Serverentfernung"
+          },
+          "server_id": {
+            "name": "Server-ID"
+          },
+          "server_name": {
+            "name": "Servername"
+          },
+          "server_sponsor": {
+            "name": "Serversponsor"
+          }
+        }
+      },
+      "upload": {
+        "name": "Upload",
+        "state_attributes": {
+          "bytes_sent": {
+            "name": "Gesendete Bytes"
+          },
+          "protocol": {
+            "name": "Protokoll"
+          },
+          "server_country": {
+            "name": "Serverland"
+          },
+          "server_id": {
+            "name": "Server-ID"
+          },
+          "server_name": {
+            "name": "Servername"
+          },
+          "server_sponsor": {
+            "name": "Serversponsor"
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "server_not_found": {
+      "message": "Ausgewählter Server wurde nicht gefunden"
+    },
+    "setup_failed": {
+      "message": "Speedtest.net-Konfiguration konnte nicht abgerufen werden"
+    },
+    "update_failed": {
+      "message": "Beim Ausführen des Geschwindigkeitstests ist ein Fehler aufgetreten"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "manual": "Automatische geplante Tests deaktivieren",
+          "protocol": "Übertragungsprotokoll",
+          "scan_interval": "Aktualisierungsintervall (Minuten)",
+          "server_name": "Testserver auswählen"
+        },
+        "data_description": {
+          "manual": "Tests nur manuell über die Schaltfläche Geschwindigkeitstest starten oder die Aktualisierungsaktion ausführen.",
+          "protocol": "Auto bevorzugt TCP über Port 8080 mit automatischem HTTPS-Fallback.",
+          "scan_interval": "Minuten zwischen automatischen Geschwindigkeitstests (15-1440).",
+          "server_name": "Der zu verwendende Speedtest.net-Server. Wählen Sie *Auto Detect für den Server mit der niedrigsten Latenz."
+        }
+      }
+    }
+  }
+}

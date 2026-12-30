@@ -1,0 +1,38 @@
+{
+  "entity": {
+    "button": {
+      "run_speedtest": {
+        "default": "mdi:speedometer"
+      }
+    },
+    "sensor": {
+      "download": {
+        "default": "mdi:download-network"
+      },
+      "upload": {
+        "default": "mdi:upload-network"
+      },
+      "ping": {
+        "default": "mdi:timer-outline"
+      },
+      "jitter": {
+        "default": "mdi:pulse"
+      },
+      "loaded_ping_download": {
+        "default": "mdi:download-lock"
+      },
+      "loaded_ping_upload": {
+        "default": "mdi:upload-lock"
+      },
+      "packet_loss": {
+        "default": "mdi:alert-network-outline"
+      },
+      "protocol": {
+        "default": "mdi:swap-horizontal"
+      },
+      "server": {
+        "default": "mdi:server-network"
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Do you want to start setup?"
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "run_speedtest": {
+        "name": "Run speed test"
+      }
+    },
+    "sensor": {
+      "download": {
+        "name": "Download",
+        "state_attributes": {
+          "bytes_received": {
+            "name": "Bytes received"
+          },
+          "protocol": {
+            "name": "Protocol"
+          },
+          "server_country": {
+            "name": "Server country"
+          },
+          "server_id": {
+            "name": "Server ID"
+          },
+          "server_name": {
+            "name": "Server name"
+          },
+          "server_sponsor": {
+            "name": "Server sponsor"
+          }
+        }
+      },
+      "jitter": {
+        "name": "Jitter"
+      },
+      "loaded_ping_download": {
+        "name": "Loaded ping (download)"
+      },
+      "loaded_ping_upload": {
+        "name": "Loaded ping (upload)"
+      },
+      "packet_loss": {
+        "name": "Packet loss"
+      },
+      "ping": {
+        "name": "Ping",
+        "state_attributes": {
+          "protocol": {
+            "name": "Protocol"
+          },
+          "server_country": {
+            "name": "Server country"
+          },
+          "server_distance": {
+            "name": "Server distance"
+          },
+          "server_id": {
+            "name": "Server ID"
+          },
+          "server_name": {
+            "name": "Server name"
+          },
+          "server_sponsor": {
+            "name": "Server sponsor"
+          }
+        }
+      },
+      "protocol": {
+        "name": "Protocol",
+        "state": {
+          "http": "HTTP",
+          "tcp": "TCP"
+        }
+      },
+      "server": {
+        "name": "Server",
+        "state_attributes": {
+          "server_country": {
+            "name": "Server country"
+          },
+          "server_distance": {
+            "name": "Server distance"
+          },
+          "server_id": {
+            "name": "Server ID"
+          },
+          "server_name": {
+            "name": "Server name"
+          },
+          "server_sponsor": {
+            "name": "Server sponsor"
+          }
+        }
+      },
+      "upload": {
+        "name": "Upload",
+        "state_attributes": {
+          "bytes_sent": {
+            "name": "Bytes sent"
+          },
+          "protocol": {
+            "name": "Protocol"
+          },
+          "server_country": {
+            "name": "Server country"
+          },
+          "server_id": {
+            "name": "Server ID"
+          },
+          "server_name": {
+            "name": "Server name"
+          },
+          "server_sponsor": {
+            "name": "Server sponsor"
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "server_not_found": {
+      "message": "Selected server is not found"
+    },
+    "setup_failed": {
+      "message": "Unable to retrieve Speedtest.net configuration"
+    },
+    "update_failed": {
+      "message": "An error occurred while running the speed test"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "manual": "Disable automatic scheduled tests",
+          "protocol": "Transfer protocol",
+          "scan_interval": "Update interval (minutes)",
+          "server_name": "Select test server"
+        },
+        "data_description": {
+          "manual": "Only run speed tests when triggered manually via the Run speed test button or update action.",
+          "protocol": "Auto prefers raw TCP port 8080 with automatic HTTPS fallback.",
+          "scan_interval": "Minutes between automatic speed tests (15-1440).",
+          "server_name": "The Speedtest.net server to use for tests. Select *Auto Detect to choose the lowest-latency server."
+        }
+      }
+    }
+  }
+}

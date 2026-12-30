@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Voulez-vous démarrer la configuration ?"
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "run_speedtest": {
+        "name": "Lancer le test de débit"
+      }
+    },
+    "sensor": {
+      "download": {
+        "name": "Téléchargement",
+        "state_attributes": {
+          "bytes_received": {
+            "name": "Octets reçus"
+          },
+          "protocol": {
+            "name": "Protocole"
+          },
+          "server_country": {
+            "name": "Pays du serveur"
+          },
+          "server_id": {
+            "name": "ID du serveur"
+          },
+          "server_name": {
+            "name": "Nom du serveur"
+          },
+          "server_sponsor": {
+            "name": "Sponsor du serveur"
+          }
+        }
+      },
+      "jitter": {
+        "name": "Gigue"
+      },
+      "loaded_ping_download": {
+        "name": "Ping en charge (téléchargement)"
+      },
+      "loaded_ping_upload": {
+        "name": "Ping en charge (envoi)"
+      },
+      "packet_loss": {
+        "name": "Perte de paquets"
+      },
+      "ping": {
+        "name": "Ping",
+        "state_attributes": {
+          "protocol": {
+            "name": "Protocole"
+          },
+          "server_country": {
+            "name": "Pays du serveur"
+          },
+          "server_distance": {
+            "name": "Distance du serveur"
+          },
+          "server_id": {
+            "name": "ID du serveur"
+          },
+          "server_name": {
+            "name": "Nom du serveur"
+          },
+          "server_sponsor": {
+            "name": "Sponsor du serveur"
+          }
+        }
+      },
+      "protocol": {
+        "name": "Protocole",
+        "state": {
+          "http": "HTTP",
+          "tcp": "TCP"
+        }
+      },
+      "server": {
+        "name": "Serveur",
+        "state_attributes": {
+          "server_country": {
+            "name": "Pays du serveur"
+          },
+          "server_distance": {
+            "name": "Distance du serveur"
+          },
+          "server_id": {
+            "name": "ID du serveur"
+          },
+          "server_name": {
+            "name": "Nom du serveur"
+          },
+          "server_sponsor": {
+            "name": "Sponsor du serveur"
+          }
+        }
+      },
+      "upload": {
+        "name": "Envoi",
+        "state_attributes": {
+          "bytes_sent": {
+            "name": "Octets envoyés"
+          },
+          "protocol": {
+            "name": "Protocole"
+          },
+          "server_country": {
+            "name": "Pays du serveur"
+          },
+          "server_id": {
+            "name": "ID du serveur"
+          },
+          "server_name": {
+            "name": "Nom du serveur"
+          },
+          "server_sponsor": {
+            "name": "Sponsor du serveur"
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "server_not_found": {
+      "message": "Le serveur sélectionné est introuvable"
+    },
+    "setup_failed": {
+      "message": "Impossible de récupérer la configuration Speedtest.net"
+    },
+    "update_failed": {
+      "message": "Une erreur est survenue lors de l'exécution du test de débit"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "manual": "Désactiver les tests automatiques planifiés",
+          "protocol": "Protocole de transfert",
+          "scan_interval": "Intervalle de mise à jour (minutes)",
+          "server_name": "Sélectionner le serveur de test"
+        },
+        "data_description": {
+          "manual": "Exécuter les tests uniquement manuellement via le bouton Lancer le test de débit ou l'action de mise à jour.",
+          "protocol": "Auto privilégie le TCP brut sur le port 8080 avec repli automatique vers HTTPS.",
+          "scan_interval": "Minutes entre les tests de débit automatiques (15-1440).",
+          "server_name": "Le serveur Speedtest.net à utiliser pour les tests. Sélectionnez *Auto Detect pour choisir le serveur le plus rapide."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "¿Quieres iniciar la configuración?"
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "run_speedtest": {
+        "name": "Ejecutar test de velocidad"
+      }
+    },
+    "sensor": {
+      "download": {
+        "name": "Descarga",
+        "state_attributes": {
+          "bytes_received": {
+            "name": "Bytes recibidos"
+          },
+          "protocol": {
+            "name": "Protocolo"
+          },
+          "server_country": {
+            "name": "País del servidor"
+          },
+          "server_id": {
+            "name": "ID del servidor"
+          },
+          "server_name": {
+            "name": "Nombre del servidor"
+          },
+          "server_sponsor": {
+            "name": "Patrocinador del servidor"
+          }
+        }
+      },
+      "jitter": {
+        "name": "Jitter"
+      },
+      "loaded_ping_download": {
+        "name": "Ping bajo carga (descarga)"
+      },
+      "loaded_ping_upload": {
+        "name": "Ping bajo carga (subida)"
+      },
+      "packet_loss": {
+        "name": "Pérdida de paquetes"
+      },
+      "ping": {
+        "name": "Ping",
+        "state_attributes": {
+          "protocol": {
+            "name": "Protocolo"
+          },
+          "server_country": {
+            "name": "País del servidor"
+          },
+          "server_distance": {
+            "name": "Distancia del servidor"
+          },
+          "server_id": {
+            "name": "ID del servidor"
+          },
+          "server_name": {
+            "name": "Nombre del servidor"
+          },
+          "server_sponsor": {
+            "name": "Patrocinador del servidor"
+          }
+        }
+      },
+      "protocol": {
+        "name": "Protocolo",
+        "state": {
+          "http": "HTTP",
+          "tcp": "TCP"
+        }
+      },
+      "server": {
+        "name": "Servidor",
+        "state_attributes": {
+          "server_country": {
+            "name": "País del servidor"
+          },
+          "server_distance": {
+            "name": "Distancia del servidor"
+          },
+          "server_id": {
+            "name": "ID del servidor"
+          },
+          "server_name": {
+            "name": "Nombre del servidor"
+          },
+          "server_sponsor": {
+            "name": "Patrocinador del servidor"
+          }
+        }
+      },
+      "upload": {
+        "name": "Subida",
+        "state_attributes": {
+          "bytes_sent": {
+            "name": "Bytes enviados"
+          },
+          "protocol": {
+            "name": "Protocolo"
+          },
+          "server_country": {
+            "name": "País del servidor"
+          },
+          "server_id": {
+            "name": "ID del servidor"
+          },
+          "server_name": {
+            "name": "Nombre del servidor"
+          },
+          "server_sponsor": {
+            "name": "Patrocinador del servidor"
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "server_not_found": {
+      "message": "No se encontró el servidor seleccionado"
+    },
+    "setup_failed": {
+      "message": "No se pudo obtener la configuración de Speedtest.net"
+    },
+    "update_failed": {
+      "message": "Ocurrió un error al ejecutar el test de velocidad"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "manual": "Desactivar tests automáticos programados",
+          "protocol": "Protocolo de transferencia",
+          "scan_interval": "Intervalo de actualización (minutos)",
+          "server_name": "Seleccionar servidor de test"
+        },
+        "data_description": {
+          "manual": "Ejecutar tests solo manualmente mediante el botón Ejecutar test de velocidad o la acción de actualización.",
+          "protocol": "Auto prefiere TCP directo por el puerto 8080 con respaldo automático a HTTPS.",
+          "scan_interval": "Minutos entre tests automáticos de velocidad (15-1440).",
+          "server_name": "El servidor de Speedtest.net para las pruebas. Selecciona *Auto Detect para elegir el de menor latencia."
+        }
+      }
+    }
+  }
+}

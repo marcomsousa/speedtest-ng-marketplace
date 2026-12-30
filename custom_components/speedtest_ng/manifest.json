@@ -1,0 +1,17 @@
+{
+  "domain": "speedtest_ng",
+  "name": "Speedtest.net NG",
+  "categories": [
+    "computers_network.monitoring"
+  ],
+  "codeowners": ["@marcomsousa"],
+  "config_flow": true,
+  "documentation": "https://github.com/marcomsousa/speedtest-ng-marketplace",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/marcomsousa/speedtest-ng-marketplace/issues",
+  "loggers": ["speedtest", "speedtest_ng"],
+  "requirements": ["speedtest-ng==3.3.0"],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

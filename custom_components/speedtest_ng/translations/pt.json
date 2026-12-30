@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Deseja iniciar a configuração?"
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "run_speedtest": {
+        "name": "Executar teste de velocidade"
+      }
+    },
+    "sensor": {
+      "download": {
+        "name": "Download",
+        "state_attributes": {
+          "bytes_received": {
+            "name": "Bytes recebidos"
+          },
+          "protocol": {
+            "name": "Protocolo"
+          },
+          "server_country": {
+            "name": "País do servidor"
+          },
+          "server_id": {
+            "name": "ID do servidor"
+          },
+          "server_name": {
+            "name": "Nome do servidor"
+          },
+          "server_sponsor": {
+            "name": "Patrocinador do servidor"
+          }
+        }
+      },
+      "jitter": {
+        "name": "Jitter"
+      },
+      "loaded_ping_download": {
+        "name": "Ping sob carga (download)"
+      },
+      "loaded_ping_upload": {
+        "name": "Ping sob carga (upload)"
+      },
+      "packet_loss": {
+        "name": "Perda de pacotes"
+      },
+      "ping": {
+        "name": "Ping",
+        "state_attributes": {
+          "protocol": {
+            "name": "Protocolo"
+          },
+          "server_country": {
+            "name": "País do servidor"
+          },
+          "server_distance": {
+            "name": "Distância do servidor"
+          },
+          "server_id": {
+            "name": "ID do servidor"
+          },
+          "server_name": {
+            "name": "Nome do servidor"
+          },
+          "server_sponsor": {
+            "name": "Patrocinador do servidor"
+          }
+        }
+      },
+      "protocol": {
+        "name": "Protocolo",
+        "state": {
+          "http": "HTTP",
+          "tcp": "TCP"
+        }
+      },
+      "server": {
+        "name": "Servidor",
+        "state_attributes": {
+          "server_country": {
+            "name": "País do servidor"
+          },
+          "server_distance": {
+            "name": "Distância do servidor"
+          },
+          "server_id": {
+            "name": "ID do servidor"
+          },
+          "server_name": {
+            "name": "Nome do servidor"
+          },
+          "server_sponsor": {
+            "name": "Patrocinador do servidor"
+          }
+        }
+      },
+      "upload": {
+        "name": "Upload",
+        "state_attributes": {
+          "bytes_sent": {
+            "name": "Bytes enviados"
+          },
+          "protocol": {
+            "name": "Protocolo"
+          },
+          "server_country": {
+            "name": "País do servidor"
+          },
+          "server_id": {
+            "name": "ID do servidor"
+          },
+          "server_name": {
+            "name": "Nome do servidor"
+          },
+          "server_sponsor": {
+            "name": "Patrocinador do servidor"
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "server_not_found": {
+      "message": "Servidor selecionado não encontrado"
+    },
+    "setup_failed": {
+      "message": "Não foi possível obter a configuração do Speedtest.net"
+    },
+    "update_failed": {
+      "message": "Ocorreu um erro ao executar o teste de velocidade"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "manual": "Desativar testes automáticos agendados",
+          "protocol": "Protocolo de transferência",
+          "scan_interval": "Intervalo de atualização (minutos)",
+          "server_name": "Selecionar servidor de teste"
+        },
+        "data_description": {
+          "manual": "Executar testes apenas manualmente pelo botão Executar teste de velocidade ou ação de atualização.",
+          "protocol": "Auto prefere TCP direto na porta 8080 com fallback automático para HTTPS.",
+          "scan_interval": "Minutos entre testes automáticos de velocidade (15-1440).",
+          "server_name": "O servidor Speedtest.net usado nos testes. Selecione *Auto Detect para escolher o de menor latência."
+        }
+      }
+    }
+  }
+}
