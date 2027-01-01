@@ -68,6 +68,10 @@ Home Assistant Core's built-in `speedtestdotnet` integration still relies on arc
 | **Server** | `sensor` | — | Diagnostic | Disabled | Selected test server (`Sponsor (Name)`) with server metadata attributes. |
 | **Run speed test** | `button` | — | Primary | Enabled | Triggers an immediate on-demand speed test. |
 
+## Learn More
+
+For a deeper look at how the raw TCP protocol, bufferbloat measurement, and HTTP fallback work, read the technical deep-dive: [Speedtest.net NG for Home Assistant](https://www.gaap.dev/posts/speedtest-ng-home-assistant/).
+
 ## Development
 
 ```bash
